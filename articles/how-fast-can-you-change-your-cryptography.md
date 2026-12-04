@@ -20,4 +20,10 @@ Finally, bring the pilot results to your next leadership meeting to drive priori
 
 How long would it take your team to prove it?
 
+Sources:
+
+- CNN coverage: https://www.cnn.com/2026/12/03/business/encryption-threat-post-quantum-computing-intl
+- U.S. government statement (ONCD, NSA, CISA): https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities
+- Industry joint statement: https://www.anthropic.com/news/joint-statement-post-quantum-cryptography
+
 *Published on LinkedIn, December 3, 2026.*
