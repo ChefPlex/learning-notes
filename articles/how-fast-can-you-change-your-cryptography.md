@@ -4,7 +4,7 @@ How quickly could your company change its cryptography in production? Not on pap
 
 A few years ago, I helped lead an encryption rollout across about 300 services, 100 engineering teams and 10 cloud environments. Cryptography wasn't the hardest part, the legacy services without a clear owner were.
 
-That program came to mind again when I read the Guardian's coverage today. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle (it's a big list) issued a joint statement urging organizations to move faster on NIST's post-quantum standards. U.S. agencies said AI companies had disclosed findings affecting cryptography in use now.
+That program came to mind again when I read the Guardian's coverage today. Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle (it's a big list) issued a joint statement urging organizations to move faster on NIST's post-quantum standards. U.S. agencies said AI companies had disclosed findings affecting cryptography in use now.
 
 If I got handed this program, I would ask one question. If we needed to replace an algorithm across our highest-risk systems, how long would it take to make the change and prove it worked?
 
