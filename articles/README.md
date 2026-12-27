@@ -4,6 +4,7 @@ The long versions of what I publish on LinkedIn, kept here so they can be found,
 
 | Article | Written | What it covers |
 |:---|:---|:---|
+| [Who Opened the Original?](who-opened-the-original.md) | December 21, 2026 | A real number with the wrong story around it, and three questions to ask before an AI summary reaches leadership |
 | [How Quickly Could Your Company Change Its Cryptography?](how-fast-can-you-change-your-cryptography.md) | December 3, 2026 | The industry's joint post-quantum statement, and the question to ask before any plan: how long would it take to make the change and prove it worked, with lessons from a 300-service encryption rollout |
 | [Every Control Names Its Reader](every-control-names-its-reader.md) | November 22, 2026 | Two controls that were ticked done and doing nothing: ask to see a control fire, name its reader, and re-check after any move |
 | [AI Agreeing With AI Is Not a Second Opinion](ai-agreeing-with-ai-is-not-a-second-opinion.md) | November 13, 2026 | Six agents, one model, one shared blind spot: four questions to ask any team reporting AI results |

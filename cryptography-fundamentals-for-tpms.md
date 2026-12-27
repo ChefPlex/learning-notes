@@ -123,7 +123,7 @@ Cryptographic keys should be rotated periodically. If a key is compromised, rota
 
 ### Key Storage
 
-Keys must be protected. A key stored in a configuration file alongside the data it protects doesn't add security. Hardware Security Modules (HSMs) provide the strongest protection - keys are generated and stored inside tamper-resistant hardware and can't be exported in plaintext. For cloud environments, managed key management services (AWS KMS, GCP Cloud KMS, Azure Key Vault) provide strong software-based alternatives.
+Keys must be protected. A key stored in a configuration file alongside the data it protects doesn't add security. Hardware Security Modules (HSMs) provide the strongest protection - keys are generated and stored inside tamper-resistant hardware and can't be exported in plaintext. For cloud environments, managed key management services (AWS KMS, Google Cloud KMS, Azure Key Vault) are the usual alternative to running your own HSM. [AWS KMS](https://docs.aws.amazon.com/kms/latest/developerguide/overview.html) protects its keys in validated HSMs, and [Google Cloud KMS](https://docs.cloud.google.com/kms/docs/protection-levels) offers both software and HSM protection levels. Ask which level a key uses.
 
 ### Deprecated Algorithms
 
@@ -150,7 +150,7 @@ NIST approved the first three post-quantum standards on 13 August 2024:
 
 In March 2025 NIST also selected HQC as a backup key-establishment algorithm to ML-KEM ([NIST, 11 March 2025](https://www.nist.gov/news-events/news/2025/03/nist-selects-hqc-fifth-algorithm-post-quantum-encryption)).
 
-The dates a program can plan against come from NIST IR 8547, still an initial public draft (November 2024) as of October 2026. It proposes that quantum-vulnerable public-key algorithms such as RSA and elliptic-curve be deprecated after 2030 at the 112-bit security level (RSA-2048, for example) and disallowed entirely after 2035.
+The dates a program can plan against come from [NIST IR 8547](https://csrc.nist.gov/pubs/ir/8547/final), final since 27 October 2026. It deprecates quantum-vulnerable public-key algorithms such as RSA and elliptic-curve after 2030, at every approved strength, and disallows them after 2035. The 2024 draft had deprecated only the 112-bit strengths (RSA-2048, for example) after 2030.
 
 **What this means for TPMs:** a post-quantum migration is an inventory program before it is a cryptography program - the same shape as a TLS modernization. The first questions are where public-key cryptography is used, which data must stay confidential for many years, and which vendors and libraries have a post-quantum roadmap. The ability to swap an algorithm without rebuilding the system (crypto agility) is the property to ask for.
 
@@ -189,6 +189,6 @@ When your program involves cryptographic decisions, these are the questions wort
 
 ---
 
-*Working notes. Last updated September 2026.*
+*Working notes. Last updated December 2026.*
 
 *Part of the [ChefPlex TPM portfolio](https://github.com/ChefPlex/tpm-templates/blob/main/PORTFOLIO-GUIDE.md). Maintained by [Eric White](https://www.linkedin.com/in/edwhite). Licensed under [CC BY 4.0](LICENSE).*

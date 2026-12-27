@@ -452,7 +452,8 @@ on.** When those agents share a model, a prompt shape and a method of finding so
 agreement is one sample with a louder voice. They inherit the same blind spots, and identical wrong
 answers read as corroboration. **The diversity that counts is diversity of failure mode**:
 different methods, different evidence, a different model family, or a person checking a sample by
-hand.
+hand. A different model family lowers the shared blind spots; it does not remove them, so let it
+report findings and never rewrite the work.
 
 What held up in practice:
 

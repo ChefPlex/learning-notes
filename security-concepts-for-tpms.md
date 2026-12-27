@@ -74,7 +74,7 @@ US law governing the privacy and security of health information. The Security Ru
 
 US government framework for cloud services used by federal agencies. Rigorous and prescriptive - FedRAMP authorization is a significant program in itself.
 
-**TPM relevance:** FedRAMP programs have strict timelines, extensive documentation requirements, and external assessors (3PAOs). Start compliance work early - FedRAMP authorization is a long process and can't be rushed at the end. Check whether the newer [FedRAMP 20x](https://www.fedramp.gov/20x/) path applies, because its process differs from Rev 5.
+**TPM relevance:** FedRAMP programs have strict timelines, extensive documentation requirements, and external assessors (3PAOs). Start compliance work early - FedRAMP authorization is a long process and can't be rushed at the end. Check whether the newer [FedRAMP 20x](https://www.fedramp.gov/20x/) path applies, because its process differs from Rev 5. FedRAMP [stops accepting new Rev 5 applications](https://www.fedramp.gov/2026/providers/updating/deadlines/) after June 11, 2027, so a program starting now should assume 20x until shown otherwise.
 
 ### SOC 2 (System and Organization Controls 2)
 

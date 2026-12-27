@@ -20,6 +20,8 @@ https://lnkd.in/gS7gBGSY
 
 ---
 
+*Update, December 2026: the Digital Omnibus on AI moved the high-risk obligations to December 2, 2027 for stand-alone systems and August 2, 2028 for AI in regulated products. The transparency obligations are in effect.*
+
 *Posted on LinkedIn, August 8, 2026.*
 
 *Part of the [ChefPlex TPM portfolio](https://github.com/ChefPlex/tpm-templates/blob/main/PORTFOLIO-GUIDE.md). Maintained by [Eric White](https://www.linkedin.com/in/edwhite). Licensed under [CC BY 4.0](../LICENSE).*

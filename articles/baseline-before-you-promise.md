@@ -20,6 +20,6 @@ If your team is about to commit to an AI accuracy or automation target, ask to s
 
 ---
 
-*Posted on LinkedIn, September 26, 2026.*
+*Posted on LinkedIn, September 26, 2026. The year is corrected here to 2011; the post said around 2012.*
 
 *Part of the [ChefPlex TPM portfolio](https://github.com/ChefPlex/tpm-templates/blob/main/PORTFOLIO-GUIDE.md). Maintained by [Eric White](https://www.linkedin.com/in/edwhite). Licensed under [CC BY 4.0](../LICENSE).*
